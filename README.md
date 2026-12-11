@@ -145,6 +145,7 @@ An avid Slack user? A developer looking for awesome tools to build out an integr
 
 ### Python
 
+- [agent-barn](https://github.com/aai-labs/agent-barn) - Open-source control plane for AI agents that teams talk to in Slack, with every conversation, tool call, log and cost recorded.
 - [slackbot](https://github.com/lins05/slackbot) - A chat bot for Slack
 - [slacker-cli](https://github.com/juanpabloaj/slacker-cli) - Messages to slack from the command line
 - [tasks-app](https://github.com/slackapi/tasks-app) - Simple task management app produced by Slack
@@ -167,3 +168,4 @@ Contributions are always welcome! Please read the [contribution guidelines](cont
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](http://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, [Matias Singers](http://mts.io) has waived all copyright and related or neighboring rights to this work.
+
