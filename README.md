@@ -145,6 +145,7 @@ An avid Slack user? A developer looking for awesome tools to build out an integr
 
 ### Python
 
+- [app-review-alerts](https://github.com/wiks-sq/app-review-alerts) - Posts new low-star App Store reviews to a Slack channel via an incoming webhook.
 - [slackbot](https://github.com/lins05/slackbot) - A chat bot for Slack
 - [slacker-cli](https://github.com/juanpabloaj/slacker-cli) - Messages to slack from the command line
 - [tasks-app](https://github.com/slackapi/tasks-app) - Simple task management app produced by Slack
