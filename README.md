@@ -131,6 +131,7 @@ An avid Slack user? A developer looking for awesome tools to build out an integr
 
 ### JavaScript/Typescript
 
+- [Avazal](https://github.com/charlietlamb/avazal) - Self-hostable Slack client for searching conversations across workspaces and turning messages into tasks.
 - [definition-app](https://github.com/slackapi/definition-app) - App for storing and accessing company-specific phrases
 - [slack-github-action](https://github.com/slackapi/slack-github-action) - Send data into Slack using this GitHub Action
 - [slack-reporting-tool](https://github.com/slackapi/slack-reporting-tool) - App that allows team members to report offensive messages
