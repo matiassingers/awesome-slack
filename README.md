@@ -145,6 +145,7 @@ An avid Slack user? A developer looking for awesome tools to build out an integr
 
 ### Python
 
+- [research-partner-agent](https://github.com/mhngu23/research-partner-agent) - A self-hosted bot that reviews research paper drafts in a thread.
 - [slackbot](https://github.com/lins05/slackbot) - A chat bot for Slack
 - [slacker-cli](https://github.com/juanpabloaj/slacker-cli) - Messages to slack from the command line
 - [tasks-app](https://github.com/slackapi/tasks-app) - Simple task management app produced by Slack
