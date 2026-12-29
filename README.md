@@ -131,6 +131,7 @@ An avid Slack user? A developer looking for awesome tools to build out an integr
 
 ### JavaScript/Typescript
 
+- [alook](https://github.com/alookai/alook) - Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents with a built-in Slack bridge to connect local Claude Code, Codex, and OpenCode agents into Slack channels.
 - [definition-app](https://github.com/slackapi/definition-app) - App for storing and accessing company-specific phrases
 - [slack-github-action](https://github.com/slackapi/slack-github-action) - Send data into Slack using this GitHub Action
 - [slack-reporting-tool](https://github.com/slackapi/slack-reporting-tool) - App that allows team members to report offensive messages
